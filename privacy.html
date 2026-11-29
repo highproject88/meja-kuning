@@ -13,22 +13,24 @@ h1{margin-top:0;color:#b8402c}a{color:#2c6e9b}
 <body>
 <main>
 <h1>Kebijakan Privasi Meja Kuning</h1>
-<p>Terakhir diperbarui: 29 November 2026</p>
+<p>Terakhir diperbarui: 29 November 2026 (menambahkan pemberitahuan Gmail)</p>
 
 <h2>Data apa yang diakses</h2>
 <p>Jika pengguna memilih "Masuk dengan Google", Meja Kuning meminta izin berikut dari akun Google pengguna:</p>
 <ul>
 <li><b>Alamat email</b> (<code>openid</code>, <code>userinfo.email</code>): hanya untuk menampilkan akun mana yang tersambung.</li>
 <li><b>Membaca Google Calendar</b> (<code>calendar.readonly</code>): untuk mengambil judul serta tanggal/jam mulai acara dari kalender yang tidak disembunyikan, dalam rentang awal bulan lalu sampai 60 hari ke depan.</li>
+<li><b>Metadata Gmail</b> (<code>gmail.metadata</code>, <i>hanya jika pengguna menyalakan "beri tahu kalau ada email baru"</i>): untuk mengetahui jumlah email belum dibaca di Kotak Masuk serta nama pengirim, judul, dan waktu maksimal 10 email belum dibaca terbaru. Isi email dan lampiran <b>tidak</b> dibaca.</li>
 </ul>
-<p>Meja Kuning tidak membaca isi lain akun Google, dan tidak pernah membuat, mengubah, atau menghapus acara.</p>
+<p>Meja Kuning tidak membaca isi lain akun Google, dan tidak pernah membuat, mengubah, menghapus, atau mengirim acara maupun email.</p>
 
 <h2>Bagaimana data digunakan dan disimpan</h2>
 <ul>
 <li>Judul dan jam acara hanya dipakai untuk ditampilkan di kalender, daftar agenda, dan pengingat pada wallpaper di laptop pengguna.</li>
+<li>Pengirim, judul, dan waktu email belum dibaca hanya dipakai untuk menampilkan pemberitahuan "email baru" dan daftarnya di wallpaper; mengklik daftar itu membuka Gmail di browser pengguna.</li>
 <li>Semua data disimpan secara lokal di komputer pengguna. Token akses Google disimpan terenkripsi dengan Windows Data Protection (DPAPI) dan hanya bisa dibuka oleh akun Windows pengguna tersebut.</li>
 <li>Meja Kuning tidak memiliki server. Data tidak dikirim ke pembuat aplikasi maupun pihak ketiga, tidak dijual, dan tidak dipakai untuk iklan.</li>
-<li>Komunikasi hanya terjadi langsung antara komputer pengguna dan server Google (Google OAuth dan Google Calendar API).</li>
+<li>Komunikasi hanya terjadi langsung antara komputer pengguna dan server Google (Google OAuth, Google Calendar API, dan Gmail API).</li>
 </ul>
 
 <h2>Kepatuhan Google API Services User Data Policy</h2>
